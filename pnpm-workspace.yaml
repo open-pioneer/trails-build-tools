@@ -103,7 +103,16 @@ overrides:
   "ol>color-rgba": "-"
 
   # https://github.com/advisories/GHSA-3g3m-2fjr-6pw4
-  "glob@>=9.0.0 <=14.0.1": "^14.0.2"
+  # https://github.com/advisories/GHSA-qxr8-q827-836c
+  # https://github.com/advisories/GHSA-c6wh-w8c3-cv3g                 │
+  "glob@>=9.0.0 <=14.0.5": "^14.0.6"
+
+  # https://github.com/advisories/GHSA-g3hv-75wg-m249
+  # typedoc (0.28.20) depends on minimatch 10.x (see ignoreGhsas)
+  "minimatch@>=11.0.0 <=11.0.7": "^11.0.8"
+
+  # https://github.com/advisories/GHSA-w3gc-668g-rf8f
+  "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
 
 audit:
   level: "moderate"
@@ -119,6 +128,7 @@ auditConfig:
     # https://github.com/advisories/GHSA-g3hv-75wg-m249
     # eslint (header plugin) depends on minimatch 10.x
     - GHSA-g3hv-75wg-m249
+    - GHSA-c859-jr93-m5j4
 
 patchedDependencies: {}
 
